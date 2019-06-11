@@ -1,1 +1,1 @@
-![Diagrama de Classes: Beans](https://drive.google.com/open?id=1QthhkoaiQj0BAirCkQCJGd8hPBlidAPX)
+![Diagrama de Classes: Beans](https://ibb.co/9bqJSQ6)
